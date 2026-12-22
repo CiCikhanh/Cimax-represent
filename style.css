@@ -29,15 +29,6 @@ h1 em{color:var(--gold)}
 .services svg{width:36px;height:36px;fill:none;stroke:var(--gold);stroke-width:1.8;stroke-linejoin:round}
 .services h2{font:400 23px/1.2 var(--serif);margin:12px 0 8px}
 .services p{opacity:.75;max-width:240px}
-.head{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px;color:#ffd9a0}
-.head .eyebrow::before{content:"";display:inline-block;width:48px;height:1px;background:var(--gold);margin-right:22px;vertical-align:middle}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding-bottom:56px}
-.card{position:relative;min-height:230px;border-radius:14px;border:1px solid var(--line);padding:36px;display:flex;flex-direction:column;justify-content:flex-end;
-  background:linear-gradient(90deg,#2a0904cc,#2a090422),var(--img) center/cover;transition:border-color .2s}
-.card:hover{border-color:var(--gold)}
-.card h3{font:400 28px/1.2 var(--serif)}
-.card p{font-size:15px;padding-right:50px}
-.card span{position:absolute;right:22px;bottom:34px;width:36px;height:36px;border:1px solid var(--cream);border-radius:50%;display:grid;place-items:center}
 @media(max-width:900px){
   .btn.small{display:none}
   .menu{display:block}
@@ -55,6 +46,5 @@ h1 em{color:var(--gold)}
   .services li:nth-child(n+3){border-top:1px solid var(--line)}
   .services h2{font-size:19px}
   .services p{display:none}
-  .cards{grid-template-columns:1fr}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}

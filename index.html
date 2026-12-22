@@ -5,30 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CiMax | Technology &amp; Venture Studio</title>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet">
+<meta name="description" content="CiMax, a private technology and venture studio.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="wrap">
-  <a class="logo" href="#"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M27 2a19 19 0 1 0 11 30C22 36 8 17 27 2z"/></svg>CiMax</a>
-  <button class="menu" aria-label="Menu" aria-expanded="false">☰</button>
-  <nav><a class="on" href="#">Home</a><a href="#what">What We Do</a><a href="#">Studio</a><a href="#">Insights</a></nav>
-  <a class="btn small" href="mailto:hello@example.com">Private Enquiry ↗</a>
+<a class="skip" href="#main" onclick="event.preventDefault();main.focus()">Skip to content</a>
+<header class="wrap"><a class="logo" href="#home"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M27 2a19 19 0 1 0 11 30C22 36 8 17 27 2z"/></svg>CiMax</a>
+<button class="menu" aria-label="Menu" aria-expanded="false">☰</button><nav aria-label="Main"></nav>
+<div class="side"><div class="lang"><button data-l="en">EN</button>|<button data-l="vi">VI</button></div><a class="btn small" href="#enquiry"></a></div>
 </header>
-<main>
-  <section class="hero">
-    <div class="wrap">
-      <p class="eyebrow">A PRIVATE TECHNOLOGY &amp; VENTURE STUDIO</p>
-      <h1>We build<br>what comes <em>next.</em></h1>
-      <p class="lead">Technology, intelligence and creativity — turning ideas into meaningful products, platforms and global ventures.</p>
-      <a class="btn" href="mailto:hello@example.com">Request a Private Conversation ↗</a>
-    </div>
-  </section>
-  <ul class="services wrap" id="what"><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3l13 7-13 7L3 10zM3 16l13 7 13-7M3 22l13 7 13-7"/></svg><h2>Digital Products &amp; Platforms</h2><p>From idea to scalable product</p></li><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M14 3c1.500 8 4 11 11 12-7 1-9.500 4-11 12-1.500-8-4-11-11-12 7-1 9.500-4 11-12zM25 23v7M21.500 26.500h7"/></svg><h2>AI &amp; Intelligent Systems</h2><p>Practical AI for business and people</p></li><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 13h24v15H4zM4 13L3 8l23-5 1 5zM10 6.500l4 4M18 5l4 4M13 18v5l5-2.500z"/></svg><h2>Creative Technology</h2><p>Where technology meets imagination</p></li><li><svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="8" rx="12" ry="5"/><path d="M4 8v8c0 7 24 7 24 0V8M4 16v8c0 7 24 7 24 0v-8"/></svg><h2>Ventures &amp; Investment</h2><p>Building and growing next-generation ventures</p></li></ul>
-</main>
-<script>
-const b=document.querySelector('.menu'),n=document.querySelector('nav');
-b.onclick=()=>b.setAttribute('aria-expanded',n.classList.toggle('open'));
-n.onclick=()=>{n.classList.remove('open');b.setAttribute('aria-expanded',false)};
-</script>
-</body>
-</html>
+<main id="main" tabindex="-1"></main>
+<footer class="wrap"></footer>
+<script src="content.js"></script><script src="app.js"></script>
+</body></html>
